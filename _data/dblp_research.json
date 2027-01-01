@@ -87,6 +87,16 @@
       "url": "https://eprint.iacr.org/2026/273.pdf"
     },
     {
+      "title": "Witness Pseudorandom Functions for Vector Commitments and Applications",
+      "authors": "Rishabh Bhadauria, Pedro Branco, Nico Döttling, Sanjam Garg, Guru-Vamsi Policharla",
+      "authors_html": "Rishabh Bhadauria, Pedro Branco, Nico Döttling, <span class=\"is-team\">Sanjam Garg</span>, Guru-Vamsi Policharla",
+      "venue": "ASIACRYPT (4)",
+      "venue_short": "ASIACRYPT",
+      "area": "crypto",
+      "year": "2026",
+      "url": "https://eprint.iacr.org/2026/1079.pdf"
+    },
+    {
       "title": "A Framework for Witness Encryption from Linearly Verifiable SNARKs and Applications",
       "authors": "Sanjam Garg, Mohammad Hajiabadi, Dimitris Kolonelos, Abhiram Kothapalli, Guru-Vamsi Policharla",
       "authors_html": "<span class=\"is-team\">Sanjam Garg</span>, Mohammad Hajiabadi, <span class=\"is-team\">Dimitris Kolonelos</span>, Abhiram Kothapalli, Guru-Vamsi Policharla",
@@ -1874,7 +1884,7 @@
     },
     {
       "name": "ASIACRYPT",
-      "count": 10
+      "count": 11
     },
     {
       "name": "PKC",
@@ -1988,7 +1998,7 @@
   "area_stats": [
     {
       "name": "crypto",
-      "count": 129
+      "count": 130
     },
     {
       "name": "security",
@@ -2003,7 +2013,7 @@
       "count": 3
     }
   ],
-  "total_papers": 178,
+  "total_papers": 179,
   "first_year": 2007,
   "last_year": 2026
 }
